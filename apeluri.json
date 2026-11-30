@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-11-29",
+  "actualizat": "2026-11-30",
   "apeluri": [
     {
       "id": "raiffeisen-comunitati-16",
@@ -2792,13 +2792,13 @@
       "valoare": "Până la 15.000 lei pentru ONG-uri; până la 5.000 lei pentru grupuri de inițiativă",
       "cofinantare": "Nespecificată în anunț",
       "arie": "Zonele Fundației Comunitare Timișoara și ale Fundației Comunitare Banatul Montan (vezi ghidul)",
-      "status": "deschis",
-      "termen": "2026-11-29",
-      "termen_text": "29 noiembrie 2026, pe fctm.opencall.ro (consilierea obligatorie se programează până pe 27 noiembrie)",
-      "rezumat": "A șasea ediție a apelului pentru proiecte legate de bicicletă. Înainte de depunere e nevoie de o întâlnire de consiliere cu fundația. Rezultatele se anunță pe 15 decembrie 2026, iar proiectele pot începe din ianuarie 2027.",
+      "status": "recurent",
+      "termen": "",
+      "termen_text": "Anual, de obicei toamna; ediția a 6-a s-a încheiat pe 29 noiembrie 2026",
+      "rezumat": "Apel anual al Fundației Comunitare Timișoara pentru proiecte legate de bicicletă. Ediția a 6-a s-a încheiat; înainte de depunere e nevoie de o întâlnire de consiliere cu fundația, așa că urmărește anunțul ediției următoare.",
       "link": "https://www.fundatiacomunitaratimisoara.ro/cautam-idei-pe-biciclete-am-deschis-apelul-de-proiecte-ro-bike-valley/",
       "link_tip": "oficial",
-      "verificat": "2026-11-17"
+      "verificat": "2026-11-30"
     },
     {
       "id": "stiintescu-alba-4",
