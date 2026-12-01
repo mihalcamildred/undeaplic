@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-11-30",
+  "actualizat": "2026-12-01",
   "apeluri": [
     {
       "id": "raiffeisen-comunitati-16",
@@ -47,11 +47,11 @@
       "arie": "Național",
       "status": "deschis",
       "termen": "2026-12-15",
-      "termen_text": "ultima rundă se deschide pe 1 decembrie; evaluare în ordinea înscrierii",
-      "rezumat": "Cel mai simplu grant pentru ONG-urile mici, școli și grupuri de inițiativă. Runda din decembrie se umple repede, așa că pregătește dosarul înainte de 1 decembrie.",
+      "termen_text": "ultima rundă din 2026 s-a deschis pe 1 decembrie; proiectele se evaluează în ordinea înscrierii, deci cu cât aplici mai devreme, cu atât mai bine",
+      "rezumat": "Cel mai simplu grant pentru ONG-urile mici, școli și grupuri de inițiativă. Runda din decembrie e ultima din 2026 și se umple repede, așa că aplică din primele zile.",
       "link": "https://startong.ro/inscriere",
       "link_tip": "oficial",
-      "verificat": "2026-11-17"
+      "verificat": "2026-12-01"
     },
     {
       "id": "coe-ngo-grant-2027",
@@ -3424,31 +3424,6 @@
       "link": "https://fed.mai.gov.ro/fed-2021-2027/calendare-apeluri-proiecte-programele-nationale-afaceri-interne/",
       "link_tip": "oficial",
       "verificat": "2026-11-17"
-    },
-    {
-      "id": "pids-persoane-fara-adapost",
-      "titlu": "PIDS 8.2: servicii de sprijin pentru incluziunea socială a persoanelor fără adăpost",
-      "finantator": "Programul Incluziune și Demnitate Socială (PIDS), Ministerul Investițiilor și Proiectelor Europene",
-      "sursa": "UE prin România",
-      "domenii": [
-        "Social"
-      ],
-      "solicitanti": [
-        "Furnizori de servicii sociale acreditați, publici și privați (ONG-urile pot aplica dacă sunt acreditate pe Legea 197/2012)",
-        "DGASPC",
-        "Servicii publice de asistență socială"
-      ],
-      "ong_mic": false,
-      "valoare": "201.000 – 1.000.000 € / proiect, minimum 150 beneficiari; buget total 26,8 milioane €",
-      "cofinantare": "0% pentru ONG-uri",
-      "arie": "Național",
-      "status": "deschis",
-      "termen": "2026-11-30",
-      "termen_text": "deschis din 29 septembrie 2026; depunere în MySMIS 2021 până pe 30 noiembrie 2026, ora 16:00",
-      "rezumat": "Bani europeni pentru identificarea persoanelor fără adăpost sau în excluziune locativă și pentru servicii sociale care să le ajute să iasă din stradă. În fiecare proiect trebuie să fie implicat un DGASPC sau un serviciu public de asistență socială, ca solicitant sau partener.",
-      "link": "https://mfe.gov.ro/ghiduri_pids/apelurile-de-tip-competitiv-servicii-de-sprijin-pentru-incluziunea-sociala-a-persoanelor-fara-adapost-finantate-din-programul-incluziune-si-demnitate-sociala-2021-2027-prioritatea-p/",
-      "link_tip": "oficial",
-      "verificat": "2026-11-18"
     },
     {
       "id": "peo-restart-femei",
