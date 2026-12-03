@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-12-02",
+  "actualizat": "2026-12-03",
   "apeluri": [
     {
       "id": "raiffeisen-comunitati-16",
@@ -68,13 +68,13 @@
       "valoare": "până la 20.000 € / proiect (3 granturi)",
       "cofinantare": "",
       "arie": "State membre ale Consiliului Europei",
-      "status": "deschis",
-      "termen": "2026-12-02",
-      "termen_text": "ora 23:59 CET; întrebări până pe 22 noiembrie",
-      "rezumat": "Trei granturi pentru proiecte care întăresc democrația și legătura dintre societatea civilă și Consiliul Europei, derulate între februarie și octombrie 2027.",
-      "link": "https://www.juridice.ro/868070/consiliul-europei-ofera-granturi-organizatiilor-societatii-civile.html",
-      "link_tip": "presa",
-      "verificat": "2026-11-17"
+      "status": "recurent",
+      "termen": "",
+      "termen_text": "De obicei o dată pe an, cu termen la începutul lui decembrie (1 decembrie 2024, 2 decembrie 2026); ediția din 2026 s-a încheiat",
+      "rezumat": "Granturi ale Consiliului Europei pentru proiecte care întăresc democrația și legătura dintre societatea civilă și Consiliul Europei. Ediția din 2026 s-a încheiat; aplicarea se face prin e-mail, pe baza apelului publicat pe coe.int.",
+      "link": "https://rm.coe.int/cso-grant-2027-call-for-proposals-en/48802eb50f",
+      "link_tip": "oficial",
+      "verificat": "2026-12-03"
     },
     {
       "id": "crea-media-literacy-2027",
