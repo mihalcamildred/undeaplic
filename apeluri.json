@@ -1,5 +1,5 @@
 {
-  "actualizat": "2026-12-15",
+  "actualizat": "2026-12-16",
   "apeluri": [
     {
       "id": "raiffeisen-comunitati-16",
@@ -45,13 +45,13 @@
       "valoare": "până la 10.000 € (trei praguri)",
       "cofinantare": "0%",
       "arie": "Național",
-      "status": "deschis",
-      "termen": "2026-12-15",
-      "termen_text": "ultima rundă din 2026 s-a deschis pe 1 decembrie; proiectele se evaluează în ordinea înscrierii, deci cu cât aplici mai devreme, cu atât mai bine",
-      "rezumat": "Cel mai simplu grant pentru ONG-urile mici, școli și grupuri de inițiativă. Runda din decembrie e ultima din 2026 și se umple repede, așa că aplică din primele zile.",
+      "status": "recurent",
+      "termen": "",
+      "termen_text": "Anual, cu runde lunare; ediția 2026 s-a încheiat pe 15 decembrie, iar edițiile noi s-au lansat de obicei la sfârșit de februarie",
+      "rezumat": "Cel mai simplu grant pentru ONG-urile mici, școli și grupuri de inițiativă, cu runde lunare. Ediția 2026 s-a încheiat; urmărește anunțul ediției 2027 pe startong.ro.",
       "link": "https://startong.ro/inscriere",
       "link_tip": "oficial",
-      "verificat": "2026-12-01"
+      "verificat": "2026-12-16"
     },
     {
       "id": "coe-ngo-grant-2027",
