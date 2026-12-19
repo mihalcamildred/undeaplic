@@ -348,13 +348,13 @@
       "valoare": "30.000 € sau 60.000 € (sumă forfetară)",
       "cofinantare": "",
       "arie": "Cu cel puțin un partener din altă țară",
-      "status": "anuntat",
-      "termen": "",
-      "termen_text": "estimat: început de martie 2027 (în 2026 a fost 5 martie)",
+      "status": "deschis",
+      "termen": "2027-03-09",
+      "termen_text": "apelul Erasmus+ 2027 a fost publicat pe 18 noiembrie 2026; depunerea la Agenția Națională (ANPCDEFP) până pe 9 martie 2027",
       "rezumat": "Poarta de intrare în proiectele europene pentru organizațiile mici. Acum e momentul să-ți cauți partenerul din altă țară.",
       "link": "https://erasmus-plus.ec.europa.eu/programme-guide/erasmusplus-programme-guide",
       "link_tip": "oficial",
-      "verificat": "2026-11-17"
+      "verificat": "2026-12-19"
     },
     {
       "id": "erasmus-ka220-2027",
@@ -375,13 +375,13 @@
       "valoare": "sume forfetare, vezi Ghidul Erasmus+ 2027",
       "cofinantare": "",
       "arie": "Minimum trei organizații din trei țări",
-      "status": "anuntat",
-      "termen": "",
-      "termen_text": "estimat: început de martie 2027",
+      "status": "deschis",
+      "termen": "2027-03-09",
+      "termen_text": "apelul Erasmus+ 2027 a fost publicat pe 18 noiembrie 2026; depunerea la Agenția Națională (ANPCDEFP) până pe 9 martie 2027",
       "rezumat": "Proiecte mai ample de cooperare europeană în educație, formare și tineret, pentru organizații care au deja parteneri externi.",
       "link": "https://erasmus-plus.ec.europa.eu/programme-guide/erasmusplus-programme-guide",
       "link_tip": "oficial",
-      "verificat": "2026-11-17"
+      "verificat": "2026-12-19"
     },
     {
       "id": "esc-2027",
@@ -401,13 +401,13 @@
       "valoare": "vezi ghidul programului",
       "cofinantare": "",
       "arie": "Local sau internațional",
-      "status": "anuntat",
-      "termen": "",
-      "termen_text": "estimat: februarie 2027 (în 2026: 18 februarie, cu rundă suplimentară pe 1 octombrie)",
+      "status": "deschis",
+      "termen": "2027-02-18",
+      "termen_text": "proiecte de voluntariat și de solidaritate: 18 februarie 2027 (rundă opțională pe 5 octombrie 2027); echipe de voluntari în zone prioritare: 4 martie 2027; voluntariat umanitar: 22 aprilie 2027",
       "rezumat": "Proiectele de solidaritate le permit unor grupuri de tineri să-și ruleze propriul proiect local. Proiectele de voluntariat aduc voluntari din alte țări și cer eticheta de calitate.",
       "link": "https://europa.eu/youth/solidarity/organisations/calls-for-proposals",
       "link_tip": "oficial",
-      "verificat": "2026-11-15"
+      "verificat": "2026-12-19"
     },
     {
       "id": "afcn-sesiunea-2-2027",
@@ -3653,6 +3653,261 @@
       "termen_text": "deschis din 28 septembrie 2026; ghidul a fost actualizat prin corrigendum pe 17 decembrie 2026",
       "rezumat": "Finanțare pentru centre și servicii în comunitate care ajută copiii vulnerabili și familiile lor, ca să nu fie separați. Poate acoperi atât construcția sau amenajarea spațiului, cât și serviciile.",
       "link": "https://mfe.gov.ro/ghiduri_pids/apelul-de-tip-competitiv-infrastructura-si-servicii-comunitare-pentru-copii-vulnerabili-iti-valea-jiului/"
+    },
+    {
+      "finantator": "Comisia Europeană (EACEA), programul Erasmus+",
+      "sursa": "UE direct",
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "erasmus-sport-sscp-2027",
+      "titlu": "Erasmus+ Sport: parteneriate la scară mică",
+      "cod": "ERASMUS-SPORT-2027-SSCP",
+      "domenii": [
+        "Sport",
+        "Tineret"
+      ],
+      "solicitanti": [
+        "ONG-uri și cluburi sportive",
+        "Organizații publice sau private active în sport"
+      ],
+      "ong_mic": true,
+      "valoare": "granturi forfetare; buget comun cu parteneriatele de cooperare: 69,2 milioane € în 2027",
+      "arie": "UE și țările asociate Erasmus+; parteneri din cel puțin 2 țări",
+      "termen": "2027-03-09",
+      "termen_text": "depunere pe portalul Comisiei din 17 decembrie 2026",
+      "rezumat": "Varianta de Erasmus+ gândită pentru organizațiile sportive mici și la început de drum: proiecte de sport de masă, incluziune și activitate fizică, făcute împreună cu un partener din altă țară.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SSCP"
+    },
+    {
+      "finantator": "Comisia Europeană (EACEA), programul Erasmus+",
+      "sursa": "UE direct",
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "erasmus-sport-scp-2027",
+      "titlu": "Erasmus+ Sport: parteneriate de cooperare",
+      "cod": "ERASMUS-SPORT-2027-SCP",
+      "domenii": [
+        "Sport",
+        "Tineret"
+      ],
+      "solicitanti": [
+        "ONG-uri și federații sportive",
+        "Organizații publice sau private active în sport"
+      ],
+      "ong_mic": false,
+      "valoare": "granturi forfetare; buget comun cu parteneriatele la scară mică: 69,2 milioane € în 2027",
+      "arie": "UE și țările asociate Erasmus+; parteneriate internaționale",
+      "termen": "2027-03-09",
+      "termen_text": "depunere pe portalul Comisiei din 17 decembrie 2026",
+      "rezumat": "Proiecte europene mai mari în sport: integritate, incluziune, sport pentru toți, voluntariat și bună guvernanță. Potrivit pentru organizații care au mai lucrat cu parteneri internaționali.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SCP"
+    },
+    {
+      "finantator": "Comisia Europeană (EACEA), programul Erasmus+",
+      "sursa": "UE direct",
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "erasmus-sport-sncese-2027",
+      "titlu": "Erasmus+ Sport: evenimente sportive europene non-profit",
+      "cod": "ERASMUS-SPORT-2027-SNCESE",
+      "domenii": [
+        "Sport"
+      ],
+      "solicitanti": [
+        "Organizații non-profit care organizează evenimente sportive"
+      ],
+      "ong_mic": false,
+      "valoare": "buget total 12 milioane € în 2027, granturi forfetare",
+      "arie": "UE și țările asociate Erasmus+",
+      "termen": "2027-01-19",
+      "termen_text": "deschis din 24 noiembrie 2026",
+      "rezumat": "Bani pentru organizarea unor evenimente sportive cu dimensiune europeană, fără scop lucrativ, care promovează sportul pentru toți, incluziunea și activitatea fizică.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/ERASMUS-SPORT-2027-SNCESE"
+    },
+    {
+      "finantator": "Comisia Europeană (proiecte-pilot și acțiuni pregătitoare)",
+      "sursa": "UE direct",
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "pppa-sport-emergency-youth-2026",
+      "titlu": "Sport Supports: acțiuni sportive de urgență pentru tineri",
+      "cod": "PPPA-SPORT-2026-EMERGENCY-YOUTH",
+      "domenii": [
+        "Sport",
+        "Tineret"
+      ],
+      "solicitanti": [
+        "Organizații active în sport și în lucrul cu tinerii (verifică eligibilitatea în documentația apelului)"
+      ],
+      "ong_mic": false,
+      "valoare": "până la 400.000 € / proiect; aproximativ 8 granturi, buget total 1,92 milioane €",
+      "arie": "UE",
+      "termen": "2027-01-07",
+      "termen_text": "deschis din 10 noiembrie 2026",
+      "rezumat": "Proiecte care folosesc sportul pentru a sprijini tineri aflați în situații de criză sau urgență.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/PPPA-SPORT-2026-EMERGENCY-YOUTH"
+    },
+    {
+      "finantator": "Comisia Europeană (EACEA)",
+      "sursa": "UE direct",
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "cerv-rem-2026-alte-teme",
+      "titlu": "CERV: memorie europeană – victimele rome, Holocaustul, victimele LGBTIQ+, colonialism și migrație",
+      "cod": "CERV-2026-CITIZENS-REM (GENCRIME-1, GENCRIME-2, HOLOCAUSTJEW, HISTMIGRATION)",
+      "domenii": [
+        "Memorie și istorie",
+        "Drepturile omului",
+        "Incluziunea romilor"
+      ],
+      "solicitanti": [
+        "ONG"
+      ],
+      "ong_mic": false,
+      "valoare": "granturi forfetare; bugetul pentru toate temele de memorie europeană e de 28 milioane €",
+      "arie": "UE; de obicei în parteneriat cu organizații din alte țări",
+      "termen": "2027-02-24",
+      "termen_text": "deschis din 21 octombrie 2026",
+      "rezumat": "Patru teme separate pentru proiecte de memorie: comemorarea victimelor rome, a Holocaustului împotriva evreilor, a victimelor LGBTIQ+ și moștenirea colonialismului, sclaviei și migrației. Linkul duce la tema despre victimele rome; celelalte se găsesc pe același portal.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2026-CITIZENS-REM-GENCRIME-1"
+    },
+    {
+      "finantator": "Comisia Europeană (HaDEA), programul EU4Health",
+      "sursa": "UE direct",
+      "ong_mic": false,
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "termen": "2027-02-24",
+      "termen_text": "deschis din 26 noiembrie 2026",
+      "cofinantare": "de regulă 40% (20% în cazurile de „utilitate excepțională”)",
+      "id": "eu4h-2027-pj01-dizabilitati-intelectuale",
+      "titlu": "EU4Health: inegalitățile de sănătate ale persoanelor cu dizabilități intelectuale și de dezvoltare",
+      "cod": "EU4H-2027-SANTE-01-PJ-01",
+      "domenii": [
+        "Sănătate",
+        "Dizabilitate"
+      ],
+      "solicitanti": [
+        "ONG-uri, asociații și fundații",
+        "Autorități de sănătate publică, universități, institute de cercetare"
+      ],
+      "valoare": "buget total 450.000 €",
+      "arie": "UE; consorții de minimum 3 organizații din 3 țări eligibile",
+      "rezumat": "Proiecte care reduc inegalitățile de sănătate ale persoanelor cu dizabilități intelectuale și de dezvoltare, cu accent pe sănătatea inimii. ONG-urile pot aplica în parteneriat internațional.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-01"
+    },
+    {
+      "finantator": "Comisia Europeană (HaDEA), programul EU4Health",
+      "sursa": "UE direct",
+      "ong_mic": false,
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "termen": "2027-02-24",
+      "termen_text": "deschis din 26 noiembrie 2026",
+      "cofinantare": "de regulă 40% (20% în cazurile de „utilitate excepțională”)",
+      "id": "eu4h-2027-pj02-social-media-sanatate-mintala",
+      "titlu": "EU4Health: impactul rețelelor sociale asupra sănătății mintale a copiilor și tinerilor",
+      "cod": "EU4H-2027-SANTE-01-PJ-02",
+      "domenii": [
+        "Sănătate",
+        "Tineret"
+      ],
+      "solicitanti": [
+        "Organizații non-profit, inclusiv ONG-uri (verifică eligibilitatea în documentația apelului)",
+        "Autorități publice, universități"
+      ],
+      "valoare": "buget total 1 milion €",
+      "arie": "UE",
+      "rezumat": "Proiecte care abordează efectele rețelelor sociale asupra sănătății și stării de bine, mai ales asupra sănătății mintale a copiilor și tinerilor.",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/EU4H-2027-SANTE-01-PJ-02"
+    },
+    {
+      "id": "culture-moves-europe-hosts-2027",
+      "titlu": "Culture Moves Europe: găzduiește artiști în rezidență",
+      "finantator": "Comisia Europeană și Goethe-Institut (Europa Creativă)",
+      "sursa": "UE direct",
+      "domenii": [
+        "Cultură",
+        "Arte vizuale",
+        "Artele spectacolului"
+      ],
+      "solicitanti": [
+        "Organizații (persoane juridice) din domeniile culturale: arhitectură, patrimoniu, design și modă, literatură, muzică, arte performative, arte vizuale"
+      ],
+      "ong_mic": true,
+      "valoare": "50 € pe zi pentru fiecare rezident găzduit, plus sprijin pentru accesibilitate (375–1.200 €); rezidenții primesc separat diurnă și transport",
+      "cofinantare": "0%",
+      "arie": "Țările programului Europa Creativă; 1–5 rezidenți din alte țări",
+      "status": "deschis",
+      "termen": "2027-01-18",
+      "termen_text": "deschis din 15 octombrie 2026; rezidențele pot începe cel mai devreme pe 12 aprilie 2027",
+      "rezumat": "O organizație culturală, chiar și una mică, poate primi bani ca să găzduiască între 1 și 5 artiști sau profesioniști din cultură din alte țări europene. Se aplică singur, fără parteneri.",
+      "link": "https://culture.ec.europa.eu/culture-moves-europe/call-for-residency-hosts",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19"
+    },
+    {
+      "id": "greenbeat-nexus-2027",
+      "titlu": "GreenBeat Nexus: granturi pentru tranziția verde în sectorul muzical",
+      "finantator": "Programul GreenBeat Nexus (Europa Creativă)",
+      "sursa": "Internațional",
+      "domenii": [
+        "Cultură",
+        "Mediu"
+      ],
+      "solicitanti": [
+        "Organizații din sectorul muzical, inclusiv ONG-uri",
+        "PFA și întreprinderi individuale cu minimum un an de activitate"
+      ],
+      "ong_mic": true,
+      "valoare": "granturi forfetare de 30.000, 45.000 sau 60.000 €; buget total 1,2 milioane € în primul apel",
+      "cofinantare": "0%",
+      "arie": "Europa (verifică țările eligibile în ghid)",
+      "status": "deschis",
+      "termen": "2027-02-15",
+      "termen_text": "primul din trei apeluri ale programului; proiecte de 10–12 luni",
+      "rezumat": "Bani pentru festivaluri, cluburi, organizații și profesioniști din muzică care vor să-și reducă impactul asupra mediului. Se aplică singur, fără parteneri obligatorii.",
+      "link": "https://greenbeatnexus.eu/open-call/",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19"
+    },
+    {
+      "id": "costa-carras-awards-2027",
+      "titlu": "Premiile Costa Carras pentru salvarea patrimoniului în pericol",
+      "finantator": "Europa Nostra și Elliniki Etairia",
+      "sursa": "Internațional",
+      "domenii": [
+        "Cultură",
+        "Mediu"
+      ],
+      "solicitanti": [
+        "Organizații ale societății civile",
+        "Grupuri de cetățeni",
+        "Cetățeni europeni"
+      ],
+      "ong_mic": true,
+      "valoare": "premiu de aur 10.000 €, premiu de argint 5.000 €",
+      "cofinantare": "",
+      "arie": "Țările Consiliului Europei",
+      "status": "deschis",
+      "termen": "2027-01-18",
+      "termen_text": "aplicarea se face prin e-mail, cu formularul de pe site",
+      "rezumat": "Premiu, nu grant: răsplătește o campanie care a mobilizat oamenii să salveze un monument sau un loc natural aflat în pericol. Potrivit pentru ONG-urile care au dus deja o astfel de campanie.",
+      "link": "https://www.europanostra.org/apply-for-the-costa-carras-european-citizens-awards-for-the-safeguard-of-endangered-heritage-2027/",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19"
     }
   ]
 }
