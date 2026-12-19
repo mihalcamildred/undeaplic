@@ -3445,13 +3445,13 @@
       "valoare": "minimum 500.000 € / proiect (pentru 222 de participante); buget total 4,2 milioane €",
       "cofinantare": "0% pentru asociații și fundații",
       "arie": "Cele 7 regiuni mai puțin dezvoltate (fără București-Ilfov)",
-      "status": "anuntat",
-      "termen": "",
-      "termen_text": "apel în pregătire; ghidul a fost în consultare publică între 12 și 30 octombrie 2026, iar datele de depunere nu sunt anunțate",
-      "rezumat": "Proiecte pentru femei inactive sau șomere care vor să revină la muncă: consiliere, formare și sprijin la angajare. Merită pregătit de acum parteneriatul și grupul țintă de minimum 222 de femei.",
-      "link": "https://mfe.gov.ro/peo-consultare-publica-ghidul-solicitantului-conditii-specifice-restart-femei-pe-piata-muncii/",
+      "status": "deschis",
+      "termen": "2027-01-29",
+      "termen_text": "depunere în MySMIS2021 între 26 noiembrie 2026 și 29 ianuarie 2027, ora 16:00",
+      "rezumat": "Proiecte pentru femei inactive sau șomere care vor să revină la muncă: consiliere, formare și sprijin la angajare. Fiecare proiect trebuie să ajungă la minimum 222 de femei.",
+      "link": "https://mfe.gov.ro/peo-lansarea-apelului-de-tip-competitiv-restart-femei-pe-piata-muncii/",
       "link_tip": "oficial",
-      "verificat": "2026-11-18"
+      "verificat": "2026-12-19"
     },
     {
       "id": "pids-persoane-eliberate-detentie",
@@ -3467,16 +3467,16 @@
         "Furnizori de formare autorizați și de servicii de ocupare acreditați"
       ],
       "ong_mic": false,
-      "valoare": "201.000 – 1.000.000 € / proiect, minimum 200 de participanți (cifre din ghidul în consultare)",
+      "valoare": "buget total 22,3 milioane €; în ghidul pus în consultare: 201.000 – 1.000.000 € / proiect, minimum 200 de participanți",
       "cofinantare": "0% pentru ONG-uri în regiunile mai puțin dezvoltate",
       "arie": "Național",
-      "status": "anuntat",
-      "termen": "",
-      "termen_text": "apel în pregătire; ghidul a fost în consultare publică între 12 și 30 octombrie 2026, iar datele de depunere nu sunt anunțate",
-      "rezumat": "Sprijin pentru reintegrarea oamenilor care ies din închisoare: servicii sociale, consiliere, formare și ajutor la angajare. Verifică în ghidul final dacă ONG-ul tău trebuie să fie furnizor acreditat.",
-      "link": "https://mfe.gov.ro/ghiduri_pids/ghidul-solicitantului-conditii-specifice-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/",
+      "status": "deschis",
+      "termen": "2027-01-29",
+      "termen_text": "depunere în MySMIS2021 între 27 noiembrie 2026 și 29 ianuarie 2027, ora 16:00",
+      "rezumat": "Sprijin pentru reintegrarea oamenilor care ies din închisoare: servicii sociale, consiliere, formare și ajutor la angajare. ONG-urile pot aplica dacă sunt furnizori acreditați de servicii sociale, de formare sau de servicii de ocupare.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/poids-ghidul-solicitantului-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/",
       "link_tip": "oficial",
-      "verificat": "2026-11-18"
+      "verificat": "2026-12-19"
     },
     {
       "id": "cerv-2027-equal-disa",
@@ -3552,6 +3552,107 @@
       "link_tip": "oficial",
       "verificat": "2026-12-19",
       "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT"
+    },
+    {
+      "id": "pids-persoane-fara-adapost",
+      "titlu": "PIDS 8.2: servicii de sprijin pentru incluziunea socială a persoanelor fără adăpost",
+      "finantator": "Programul Incluziune și Demnitate Socială (PIDS), Ministerul Investițiilor și Proiectelor Europene",
+      "sursa": "UE prin România",
+      "domenii": [
+        "Social"
+      ],
+      "solicitanti": [
+        "Furnizori de servicii sociale acreditați, publici și privați (ONG-urile pot aplica dacă sunt acreditate pe Legea 197/2012)",
+        "DGASPC",
+        "Servicii publice de asistență socială"
+      ],
+      "ong_mic": false,
+      "valoare": "201.000 – 1.000.000 € / proiect, minimum 150 beneficiari; buget total 26,8 milioane €",
+      "cofinantare": "0% pentru ONG-uri",
+      "arie": "Național",
+      "status": "deschis",
+      "termen": "2027-01-29",
+      "termen_text": "termen prelungit până pe 29 ianuarie 2027 prin corrigendumul din 27 noiembrie 2026; depunere în MySMIS2021",
+      "rezumat": "Bani europeni pentru identificarea persoanelor fără adăpost sau în excluziune locativă și pentru servicii sociale care să le ajute să iasă din stradă. În fiecare proiect trebuie să fie implicat un DGASPC sau un serviciu public de asistență socială, ca solicitant sau partener.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/apelurile-de-tip-competitiv-servicii-de-sprijin-pentru-incluziunea-sociala-a-persoanelor-fara-adapost-finantate-din-programul-incluziune-si-demnitate-sociala-2021-2027-prioritatea-p/",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19"
+    },
+    {
+      "finantator": "Programul Incluziune și Demnitate Socială (PIDS), Ministerul Investițiilor și Proiectelor Europene",
+      "sursa": "UE prin România",
+      "ong_mic": false,
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "pids-terapii-copii-dizabilitati-iti-vj",
+      "titlu": "PIDS 7.3: terapii psihologice și îngrijire de zi pentru copiii cu dizabilități – ITI Valea Jiului (relansare)",
+      "domenii": [
+        "Dizabilitate",
+        "Social"
+      ],
+      "solicitanti": [
+        "Furnizori de servicii sociale acreditați, publici și privați (inclusiv ONG-uri acreditate)",
+        "Autorități publice locale",
+        "Unități de învățământ publice"
+      ],
+      "valoare": "buget total al apelului 1.054.141 €",
+      "arie": "ITI Valea Jiului",
+      "termen": "2027-01-15",
+      "termen_text": "depunere în MySMIS2021 între 16 noiembrie 2026 și 15 ianuarie 2027, ora 16:00",
+      "rezumat": "Bani pentru servicii de zi și terapii psihologice pentru copiii cu dizabilități din Valea Jiului. ONG-urile pot aplica dacă sunt furnizori acreditați de servicii sociale.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/apel-competitiv-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-valea-jiului-relansare/"
+    },
+    {
+      "finantator": "Programul Incluziune și Demnitate Socială (PIDS), Ministerul Investițiilor și Proiectelor Europene",
+      "sursa": "UE prin România",
+      "ong_mic": false,
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "pids-terapii-copii-dizabilitati-iti-tf",
+      "titlu": "PIDS 7.3: terapii psihologice și îngrijire de zi pentru copiii cu dizabilități – ITI Țara Făgărașului (relansare)",
+      "domenii": [
+        "Dizabilitate",
+        "Social"
+      ],
+      "solicitanti": [
+        "Furnizori de servicii sociale acreditați, publici și privați (inclusiv ONG-uri acreditate)",
+        "Autorități publice locale",
+        "Parteneriate"
+      ],
+      "valoare": "buget total al apelului 1.230.344 €",
+      "arie": "ITI Microregiunea Țara Făgărașului",
+      "termen": "2027-01-15",
+      "termen_text": "depunere între 16 noiembrie 2026 și 15 ianuarie 2027",
+      "rezumat": "Bani pentru servicii de zi și terapii psihologice pentru copiii cu dizabilități din Țara Făgărașului. ONG-urile pot aplica dacă sunt furnizori acreditați de servicii sociale.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/apel-competitiv-servicii-de-ingrijire-de-zi-terapii-psihologice-pentru-copiii-cu-dizabilitati-iti-microregiunea-tara-fagarasului-relansare/"
+    },
+    {
+      "finantator": "Programul Incluziune și Demnitate Socială (PIDS), Ministerul Investițiilor și Proiectelor Europene",
+      "sursa": "UE prin România",
+      "ong_mic": false,
+      "cofinantare": "",
+      "status": "deschis",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "id": "pids-copii-vulnerabili-iti-vj",
+      "titlu": "PIDS 5.2/5.4: infrastructură și servicii comunitare pentru copii vulnerabili – ITI Valea Jiului",
+      "domenii": [
+        "Social",
+        "Educație"
+      ],
+      "solicitanti": [
+        "Furnizori de servicii sociale acreditați, publici și privați (inclusiv ONG-uri acreditate)"
+      ],
+      "valoare": "buget total al apelului 6,73 milioane €",
+      "arie": "ITI Valea Jiului",
+      "termen": "2027-01-29",
+      "termen_text": "deschis din 28 septembrie 2026; ghidul a fost actualizat prin corrigendum pe 17 decembrie 2026",
+      "rezumat": "Finanțare pentru centre și servicii în comunitate care ajută copiii vulnerabili și familiile lor, ca să nu fie separați. Poate acoperi atât construcția sau amenajarea spațiului, cât și serviciile.",
+      "link": "https://mfe.gov.ro/ghiduri_pids/apelul-de-tip-competitiv-infrastructura-si-servicii-comunitare-pentru-copii-vulnerabili-iti-valea-jiului/"
     }
   ]
 }
