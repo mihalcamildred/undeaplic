@@ -323,11 +323,11 @@
       "arie": "UE",
       "status": "anuntat",
       "termen": "",
-      "termen_text": "în 2025, apelurile pentru anul următor au fost publicate pe 17 decembrie",
+      "termen_text": "apelurile CERV pentru 2027 au început să apară în decembrie 2026; le adăugăm pe rând pe site",
       "rezumat": "Programul CERV publică de obicei în decembrie apelurile pentru anul următor. Ultimul apel Daphne, pentru combaterea violenței de gen și împotriva copiilor, s-a închis pe 3 noiembrie 2026.",
       "link": "https://www.eacea.ec.europa.eu/news-events/news/2026-cerv-programme-calls-proposals-funding-and-tenders-portal-2025-12-17_en",
       "link_tip": "oficial",
-      "verificat": "2026-11-15"
+      "verificat": "2026-12-19"
     },
     {
       "id": "erasmus-ka210-2027",
@@ -3477,6 +3477,81 @@
       "link": "https://mfe.gov.ro/ghiduri_pids/ghidul-solicitantului-conditii-specifice-sprijin-pentru-incluziune-oferit-persoanelor-care-sunt-eliberate-din-inchisoare/",
       "link_tip": "oficial",
       "verificat": "2026-11-18"
+    },
+    {
+      "id": "cerv-2027-equal-disa",
+      "titlu": "CERV: drepturile persoanelor cu dizabilități",
+      "cod": "CERV-2027-EQUAL-DISA",
+      "domenii": [
+        "Dizabilitate",
+        "Drepturile omului"
+      ],
+      "arie": "UE; consorții de minimum 3 organizații din 3 țări eligibile",
+      "rezumat": "Proiecte care susțin dreptul persoanelor cu dizabilități la o viață independentă și la incluziune în comunitate. Se aplică în parteneriat internațional, în engleză.",
+      "finantator": "Comisia Europeană (EACEA)",
+      "sursa": "UE direct",
+      "solicitanti": [
+        "ONG"
+      ],
+      "ong_mic": false,
+      "valoare": "granturi forfetare (lump sum); suma pe proiect e în documentația apelului",
+      "cofinantare": "",
+      "status": "deschis",
+      "termen": "2027-05-20",
+      "termen_text": "depunerea începe pe 22 decembrie 2026",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DISA"
+    },
+    {
+      "id": "cerv-2027-equal-raci-disc",
+      "titlu": "CERV: combaterea rasismului, xenofobiei și intoleranței",
+      "cod": "CERV-2027-EQUAL-RACI-DISC",
+      "domenii": [
+        "Drepturile omului",
+        "Social"
+      ],
+      "arie": "UE; consorții de minimum 2 organizații din 2 țări eligibile",
+      "rezumat": "Proiecte împotriva rasismului și a discriminării, inclusiv antițigănismul, și pentru egalitatea persoanelor din grupuri rasializate. Se aplică în parteneriat internațional, în engleză.",
+      "finantator": "Comisia Europeană (EACEA)",
+      "sursa": "UE direct",
+      "solicitanti": [
+        "ONG"
+      ],
+      "ong_mic": false,
+      "valoare": "granturi forfetare (lump sum); suma pe proiect e în documentația apelului",
+      "cofinantare": "",
+      "status": "deschis",
+      "termen": "2027-05-20",
+      "termen_text": "depunerea începe pe 22 decembrie 2026",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-RACI-DISC"
+    },
+    {
+      "id": "cerv-2027-equal-diversitymgt",
+      "titlu": "CERV: diversitate și incluziune la locul de muncă",
+      "cod": "CERV-2027-EQUAL-DIVERSITYMGT",
+      "domenii": [
+        "Drepturile omului",
+        "Ocupare"
+      ],
+      "arie": "UE; consorții de minimum 4 organizații din 2 țări eligibile",
+      "rezumat": "Proiecte care fac locurile de muncă din instituții și companii mai deschise și mai echitabile pentru toți angajații. Se aplică în parteneriat internațional, în engleză.",
+      "finantator": "Comisia Europeană (EACEA)",
+      "sursa": "UE direct",
+      "solicitanti": [
+        "ONG"
+      ],
+      "ong_mic": false,
+      "valoare": "granturi forfetare (lump sum); suma pe proiect e în documentația apelului",
+      "cofinantare": "",
+      "status": "deschis",
+      "termen": "2027-05-20",
+      "termen_text": "depunerea începe pe 22 decembrie 2026",
+      "link_tip": "oficial",
+      "verificat": "2026-12-19",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-DIVERSITYMGT"
     }
   ]
 }
