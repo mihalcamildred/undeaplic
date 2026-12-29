@@ -3908,6 +3908,31 @@
       "link": "https://www.europanostra.org/apply-for-the-costa-carras-european-citizens-awards-for-the-safeguard-of-endangered-heritage-2027/",
       "link_tip": "oficial",
       "verificat": "2026-12-19"
+    },
+    {
+      "id": "wwf-life-asap-tineri-2027",
+      "titlu": "WWF România – LIFE ASAP: grant pentru acțiuni climatice cu tinerii",
+      "cod": "LIFE ASAP – apelul 3",
+      "finantator": "WWF România (proiect LIFE ASAP, finanțat prin programul LIFE al Comisiei Europene)",
+      "sursa": "Fundație",
+      "domenii": [
+        "Mediu",
+        "Tineret"
+      ],
+      "solicitanti": [
+        "ONG"
+      ],
+      "ong_mic": true,
+      "valoare": "5.000 € (un singur grant, pentru proiectul cu cel mai mare punctaj)",
+      "cofinantare": "",
+      "arie": "Reșița, Ploiești, Iași, Botoșani, Alba Iulia (minimum două orașe)",
+      "status": "deschis",
+      "termen": "2027-01-22",
+      "termen_text": "22 ianuarie 2027, ora 19:00",
+      "rezumat": "Pentru ONG-uri care pun în practică propunerile climatice formulate de tineri (15–24 ani) în cel puțin două dintre orașele vizate: intervenții locale, ateliere, planificare participativă, consultări, mentorat. Implementare ianuarie–iulie 2027. Dosarul (formular, buget, declarații) se trimite pe email.",
+      "link": "https://wwf.ro/life-asap/apel-pentru-propuneri-de-proiecte-pentru-tineri-2027/",
+      "link_tip": "oficial",
+      "verificat": "2026-12-29"
     }
   ]
 }
