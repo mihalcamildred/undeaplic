@@ -3933,6 +3933,61 @@
       "link": "https://wwf.ro/life-asap/apel-pentru-propuneri-de-proiecte-pentru-tineri-2027/",
       "link_tip": "oficial",
       "verificat": "2026-12-29"
+    },
+    {
+      "id": "cerv-2027-equal-lgbtiq",
+      "titlu": "CERV: combaterea discriminării împotriva persoanelor LGBTIQ",
+      "cod": "CERV-2027-EQUAL-LGBTIQ",
+      "domenii": [
+        "Drepturile omului",
+        "Egalitate de gen"
+      ],
+      "arie": "UE și țările asociate CERV; consorții internaționale",
+      "rezumat": "Proiecte care combat discriminarea împotriva persoanelor LGBTIQ, promovează egalitatea și le cresc protecția și siguranța. Se aplică în parteneriat internațional, în engleză.",
+      "finantator": "Comisia Europeană (EACEA)",
+      "sursa": "UE direct",
+      "solicitanti": [
+        "ONG"
+      ],
+      "ong_mic": false,
+      "valoare": "granturi forfetare (lump sum); suma pe proiect e în documentația apelului",
+      "cofinantare": "",
+      "status": "deschis",
+      "termen": "2027-05-20",
+      "termen_text": "depunerea a început pe 22 decembrie 2026",
+      "link_tip": "oficial",
+      "verificat": "2026-12-30",
+      "link": "https://ec.europa.eu/info/funding-tenders/opportunities/portal/screen/opportunities/topic-details/CERV-2027-EQUAL-LGBTIQ"
+    },
+    {
+      "id": "esf-si-2026-sports-culture",
+      "titlu": "FSE+ Inovare socială+: acces la sport și cultură pentru copiii vulnerabili",
+      "cod": "ESF-SI-2026-SPORTS-CULTURE-01",
+      "domenii": [
+        "Social",
+        "Sport",
+        "Cultură",
+        "Copii"
+      ],
+      "arie": "UE și țările asociate EaSI; consorții de minimum 2 organizații din 2 țări",
+      "rezumat": "Proiecte transnaționale care aduc copiii aflați în risc de sărăcie sau excluziune la activități sportive sau culturale timp de cel puțin șase luni: identificarea copiilor, activitățile propriu-zise, monitorizare și evaluare, participare la evenimente de învățare. Pot aplica cluburi sportive, organizații culturale, ONG-uri care lucrează cu copii, furnizori de servicii sociale, școli și autorități. Coordonatorul privat trebuie să fi gestionat deja un proiect internațional de peste 200.000 €. Durată 18–24 luni; depunere pe portalul eSInnis.",
+      "finantator": "Comisia Europeană, prin Agenția Fondului Social European (ESFA)",
+      "sursa": "UE direct",
+      "solicitanti": [
+        "ONG",
+        "Organizații publice sau private active în sport",
+        "Operator cultural",
+        "Autorități publice locale"
+      ],
+      "ong_mic": false,
+      "valoare": "200.000–800.000 € / proiect (buget total 12 mil. €)",
+      "cofinantare": "minimum 10%",
+      "status": "deschis",
+      "termen": "2027-03-01",
+      "termen_text": "1 martie 2027, ora 17:00 (ora Bruxelles-ului)",
+      "link_tip": "oficial",
+      "verificat": "2026-12-30",
+      "link": "https://www.socialinnovationplus.eu/new-call-innovative-solutions-for-offering-children-in-need-access-to-sports-or-culture/"
     }
   ]
 }
